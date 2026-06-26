@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0010541,1,0.6270,AI Research Engineer . 6.2 yrs exp . 8 matched skills . recruiter response 59%
+CAND_0067866,2,0.6187,Senior Software Engineer (ML) . 6.4 yrs exp . 5 matched skills . recruiter response 79%
+CAND_0046703,3,0.6110,Senior Software Engineer . 4.5 yrs exp . 4 matched skills . recruiter response 76%
+CAND_0048558,4,0.5939,Data Scientist . 6.7 yrs exp . 3 matched skills . recruiter response 80%
+CAND_0021100,5,0.5875,Data Engineer . 7.0 yrs exp . 4 matched skills . recruiter response 74%
+CAND_0051970,6,0.5788,Analytics Engineer . 6.4 yrs exp . 3 matched skills . recruiter response 74%
+CAND_0096104,7,0.5783,AI Specialist . 7.0 yrs exp . 3 matched skills . recruiter response 33%
+CAND_0048166,8,0.5705,ML Engineer . 5.2 yrs exp . 4 matched skills . recruiter response 48%
+CAND_0051466,9,0.5698,AI Research Engineer . 5.3 yrs exp . 4 matched skills . recruiter response 65%
+CAND_0001729,10,0.5692,Backend Engineer . 5.5 yrs exp . 3 matched skills . recruiter response 73%
+CAND_0084391,11,0.5687,AI Research Engineer . 3.5 yrs exp . 5 matched skills . recruiter response 49%
+CAND_0067041,12,0.5667,Data Scientist . 6.9 yrs exp . 5 matched skills . recruiter response 34%
+CAND_0094891,13,0.5647,Data Engineer . 5.8 yrs exp . 3 matched skills . recruiter response 74%
+CAND_0094564,14,0.5629,Analytics Engineer . 5.1 yrs exp . 3 matched skills . recruiter response 73%
+CAND_0047310,15,0.5606,Senior Data Engineer . 6.8 yrs exp . 2 matched skills . recruiter response 43%
+CAND_0040677,16,0.5604,AI Research Engineer . 4.2 yrs exp . 5 matched skills . recruiter response 37%
+CAND_0093193,17,0.5602,Senior Machine Learning Engineer . 7.9 yrs exp . 3 matched skills . recruiter response 61%
+CAND_0028228,18,0.5597,Software Engineer . 6.0 yrs exp . 3 matched skills . recruiter response 23%
+CAND_0001267,19,0.5589,Analytics Engineer . 6.1 yrs exp . 2 matched skills . recruiter response 39%
+CAND_0005538,20,0.5565,Senior AI Engineer . 5.9 yrs exp . 3 matched skills . recruiter response 81%
+CAND_0073883,21,0.5559,AI Specialist . 5.3 yrs exp . 4 matched skills . recruiter response 92%
+CAND_0079946,22,0.5548,Software Engineer . 4.8 yrs exp . 5 matched skills . recruiter response 59%
+CAND_0089464,23,0.5548,Data Engineer . 6.1 yrs exp . 2 matched skills . recruiter response 73%
+CAND_0073961,24,0.5539,Senior Data Engineer . 3.5 yrs exp . 2 matched skills . recruiter response 66%
+CAND_0017171,25,0.5531,Analytics Engineer . 6.7 yrs exp . 2 matched skills . recruiter response 75%
+CAND_0049978,26,0.5506,Senior Software Engineer (ML) . 6.6 yrs exp . 4 matched skills . recruiter response 71%
+CAND_0046542,27,0.5492,Data Engineer . 6.0 yrs exp . 2 matched skills . recruiter response 54%
+CAND_0059795,28,0.5491,Senior Software Engineer (ML) . 5.6 yrs exp . 3 matched skills . recruiter response 75%
+CAND_0087006,29,0.5488,Senior Software Engineer (ML) . 5.7 yrs exp . 4 matched skills . recruiter response 32%
+CAND_0087804,30,0.5469,AI Specialist . 4.1 yrs exp . 6 matched skills . recruiter response 42%
+CAND_0089406,31,0.5465,Data Scientist . 4.2 yrs exp . 5 matched skills . recruiter response 50%
+CAND_0064020,32,0.5463,Senior Software Engineer . 5.9 yrs exp . 5 matched skills . recruiter response 64%
+CAND_0094685,33,0.5458,AI Research Engineer . 3.5 yrs exp . 2 matched skills . recruiter response 68%
+CAND_0071981,34,0.5449,Data Engineer . 7.1 yrs exp . 2 matched skills . recruiter response 26%
+CAND_0036676,35,0.5427,Analytics Engineer . 6.6 yrs exp . 1 matched skills . recruiter response 38%
+CAND_0001193,36,0.5412,Software Engineer . 5.0 yrs exp . 5 matched skills . recruiter response 19%
+CAND_0016881,37,0.5410,Senior Software Engineer . 6.6 yrs exp . 3 matched skills . recruiter response 70%
+CAND_0069643,38,0.5410,Senior Software Engineer . 7.1 yrs exp . 3 matched skills . recruiter response 81%
+CAND_0087228,39,0.5400,Software Engineer . 6.5 yrs exp . 2 matched skills . recruiter response 44%
+CAND_0020721,40,0.5397,Data Engineer . 6.9 yrs exp . 4 matched skills . recruiter response 78%
+CAND_0010283,41,0.5394,AI Specialist . 5.3 yrs exp . 4 matched skills . recruiter response 55%
+CAND_0014909,42,0.5382,Computer Vision Engineer . 4.8 yrs exp . 2 matched skills . recruiter response 76%
+CAND_0059604,43,0.5372,Senior Data Engineer . 7.1 yrs exp . 3 matched skills . recruiter response 34%
+CAND_0004708,44,0.5370,Data Analyst . 6.6 yrs exp . 4 matched skills . recruiter response 69%
+CAND_0042441,45,0.5365,AI Research Engineer . 4.1 yrs exp . 4 matched skills . recruiter response 72%
+CAND_0017858,46,0.5364,Software Engineer . 4.4 yrs exp . 2 matched skills . recruiter response 17%
+CAND_0067360,47,0.5359,Senior Software Engineer . 5.1 yrs exp . 2 matched skills . recruiter response 68%
+CAND_0038552,48,0.5358,Senior Software Engineer . 6.1 yrs exp . 2 matched skills . recruiter response 35%
+CAND_0067291,49,0.5356,Software Engineer . 3.9 yrs exp . 2 matched skills . recruiter response 54%
+CAND_0056210,50,0.5352,Data Engineer . 6.7 yrs exp . 3 matched skills . recruiter response 78%
+CAND_0038631,51,0.5349,Backend Engineer . 7.9 yrs exp . 3 matched skills . recruiter response 62%
+CAND_0029614,52,0.5347,Backend Engineer . 5.3 yrs exp . 0 matched skills . recruiter response 45%
+CAND_0050928,53,0.5338,Senior Software Engineer . 7.3 yrs exp . 3 matched skills . recruiter response 37%
+CAND_0046278,54,0.5332,Senior Software Engineer (ML) . 4.6 yrs exp . 3 matched skills . recruiter response 50%
+CAND_0012591,55,0.5317,Backend Engineer . 6.5 yrs exp . 2 matched skills . recruiter response 19%
+CAND_0092170,56,0.5284,Senior Software Engineer . 7.2 yrs exp . 2 matched skills . recruiter response 17%
+CAND_0023914,57,0.5281,Backend Engineer . 6.2 yrs exp . 3 matched skills . recruiter response 49%
+CAND_0087128,58,0.5281,Data Analyst . 5.5 yrs exp . 2 matched skills . recruiter response 75%
+CAND_0058325,59,0.5279,Backend Engineer . 5.6 yrs exp . 2 matched skills . recruiter response 67%
+CAND_0074325,60,0.5279,AI Research Engineer . 3.9 yrs exp . 5 matched skills . recruiter response 47%
+CAND_0015784,61,0.5274,Data Engineer . 7.4 yrs exp . 2 matched skills . recruiter response 59%
+CAND_0023174,62,0.5266,Software Engineer . 6.0 yrs exp . 2 matched skills . recruiter response 44%
+CAND_0088766,63,0.5264,Data Analyst . 4.4 yrs exp . 3 matched skills . recruiter response 74%
+CAND_0007655,64,0.5263,Senior Data Engineer . 5.4 yrs exp . 3 matched skills . recruiter response 75%
+CAND_0006766,65,0.5240,Senior Software Engineer . 6.4 yrs exp . 3 matched skills . recruiter response 23%
+CAND_0040480,66,0.5239,Senior Data Engineer . 5.4 yrs exp . 3 matched skills . recruiter response 75%
+CAND_0062561,67,0.5238,ML Engineer . 5.9 yrs exp . 1 matched skills . recruiter response 36%
+CAND_0013665,68,0.5236,Senior Software Engineer (ML) . 5.2 yrs exp . 3 matched skills . recruiter response 73%
+CAND_0088625,69,0.5224,Backend Engineer . 7.9 yrs exp . 1 matched skills . recruiter response 80%
+CAND_0094079,70,0.5223,Senior Software Engineer . 7.7 yrs exp . 3 matched skills . recruiter response 51%
+CAND_0008115,71,0.5220,Full Stack Developer . 9.6 yrs exp . 2 matched skills . recruiter response 35%
+CAND_0057927,72,0.5218,Senior Software Engineer . 7.3 yrs exp . 1 matched skills . recruiter response 54%
+CAND_0037794,73,0.5209,Senior Data Engineer . 7.4 yrs exp . 3 matched skills . recruiter response 75%
+CAND_0059210,74,0.5207,Software Engineer . 9.6 yrs exp . 2 matched skills . recruiter response 45%
+CAND_0018080,75,0.5206,Senior Data Engineer . 5.2 yrs exp . 1 matched skills . recruiter response 81%
+CAND_0025923,76,0.5206,Senior Software Engineer (ML) . 5.0 yrs exp . 3 matched skills . recruiter response 84%
+CAND_0066787,77,0.5206,Software Engineer . 7.0 yrs exp . 2 matched skills . recruiter response 56%
+CAND_0049374,78,0.5204,Data Engineer . 5.7 yrs exp . 1 matched skills . recruiter response 58%
+CAND_0056435,79,0.5203,Senior Data Engineer . 4.2 yrs exp . 2 matched skills . recruiter response 41%
+CAND_0023194,80,0.5200,Backend Engineer . 6.3 yrs exp . 3 matched skills . recruiter response 34%
+CAND_0030227,81,0.5195,Analytics Engineer . 7.2 yrs exp . 2 matched skills . recruiter response 73%
+CAND_0087373,82,0.5191,Data Engineer . 5.9 yrs exp . 2 matched skills . recruiter response 23%
+CAND_0038944,83,0.5190,Senior Data Engineer . 6.2 yrs exp . 3 matched skills . recruiter response 82%
+CAND_0064928,84,0.5188,Software Engineer . 5.2 yrs exp . 2 matched skills . recruiter response 54%
+CAND_0066535,85,0.5186,Data Analyst . 4.8 yrs exp . 1 matched skills . recruiter response 49%
+CAND_0035553,86,0.5176,Senior Data Engineer . 8.0 yrs exp . 2 matched skills . recruiter response 30%
+CAND_0004300,87,0.5174,Software Engineer . 7.4 yrs exp . 1 matched skills . recruiter response 54%
+CAND_0058817,88,0.5174,Senior Software Engineer . 5.3 yrs exp . 2 matched skills . recruiter response 49%
+CAND_0022747,89,0.5169,Analytics Engineer . 7.9 yrs exp . 2 matched skills . recruiter response 75%
+CAND_0071635,90,0.5161,Software Engineer . 5.6 yrs exp . 1 matched skills . recruiter response 62%
+CAND_0030034,91,0.5154,Software Engineer . 4.2 yrs exp . 3 matched skills . recruiter response 69%
+CAND_0051240,92,0.5153,Senior Software Engineer . 5.4 yrs exp . 1 matched skills . recruiter response 55%
+CAND_0022430,93,0.5138,Senior Data Engineer . 3.9 yrs exp . 3 matched skills . recruiter response 65%
+CAND_0047151,94,0.5136,Backend Engineer . 5.9 yrs exp . 3 matched skills . recruiter response 38%
+CAND_0087796,95,0.5134,Software Engineer . 6.3 yrs exp . 1 matched skills . recruiter response 72%
+CAND_0003634,96,0.5125,Software Engineer . 8.3 yrs exp . 2 matched skills . recruiter response 74%
+CAND_0030740,97,0.5125,Data Engineer . 7.3 yrs exp . 2 matched skills . recruiter response 48%
+CAND_0088089,98,0.5125,Analytics Engineer . 5.9 yrs exp . 2 matched skills . recruiter response 35%
+CAND_0074647,99,0.5124,Analytics Engineer . 4.5 yrs exp . 1 matched skills . recruiter response 74%
+CAND_0033662,100,0.5123,Senior Software Engineer . 7.5 yrs exp . 1 matched skills . recruiter response 26%

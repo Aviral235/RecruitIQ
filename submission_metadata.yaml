@@ -1,0 +1,65 @@
+# Redrob Hackathon — Submission Metadata
+# Copy this file to your repo root as `submission_metadata.yaml`
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Team_RecruitIQ"  # Customize this with your registered team name
+
+primary_contact:
+  name: "Aviral"
+  email: "aviral@example.com"   # Customize with your email
+  phone: "+91-XXXXXXXXXX"        # Customize with your phone number
+
+team_members:
+  - name: "Aviral"
+    email: "aviral@example.com"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/aviral/recruitiq"  # Update with your repo URL
+sandbox_link: "https://huggingface.co/spaces/aviral/recruitiq-ranker"  # Update with your sandbox URL
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.14.0"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Claude/Gemini for architectural design, code formatting, refactoring, and implementing the sorting tie-breaker rules. No candidate data was sent to external LLMs.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Hybrid semantic ranker utilizing sentence-transformers (all-MiniLM-L6-v2) for multi-field late-pooling embeddings and BM25Okapi for high-precision exact term matching. The scores from dense retrieval, sparse retrieval, and a custom multi-signal heuristic scorer are fused using Reciprocal Rank Fusion (RRF, k=60) to achieve balanced rankings. Red flags and domain mismatches are analyzed deterministically to apply disqualification rules without LLM hallucination.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

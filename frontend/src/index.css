@@ -1,0 +1,108 @@
+/* ── Google Font (must be first) ──────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ────────────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { font-family: 'Inter', system-ui, sans-serif; }
+
+  body {
+    margin: 0;
+    background: #020617; /* slate-950 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Thin scrollbar in sidebar / main panel */
+  ::-webkit-scrollbar        { width: 5px; }
+  ::-webkit-scrollbar-track  { background: transparent; }
+  ::-webkit-scrollbar-thumb  { background: #334155; border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+  code, kbd, pre, .font-mono { font-family: 'JetBrains Mono', monospace; }
+}
+
+/* ── Reusable component classes ─────────────────────────────────────────── */
+@layer components {
+
+  /* Header */
+  .riq-header {
+    @apply bg-slate-900 border-b border-slate-800 px-6 py-4
+           flex items-center justify-between;
+  }
+  .riq-header__brand  { @apply flex items-center gap-3; }
+  .riq-header__logo   {
+    @apply w-9 h-9 bg-indigo-600 rounded-lg flex items-center justify-center;
+  }
+  .riq-header__title  { @apply text-white font-bold text-lg tracking-tight; }
+  .riq-header__subtitle {
+    @apply text-slate-500 text-xs font-mono;
+  }
+  .riq-header__badge  {
+    @apply flex items-center gap-2 text-xs font-mono text-slate-400
+           bg-slate-800 px-3 py-1.5 rounded-full;
+  }
+
+  /* Sidebar */
+  .riq-sidebar {
+    @apply w-80 bg-slate-900 border-r border-slate-800
+           p-5 flex flex-col gap-5 shrink-0;
+  }
+  .riq-sidebar__file-header {
+    @apply flex items-center justify-between mb-2;
+  }
+
+  /* Form controls */
+  .riq-label {
+    @apply text-xs font-mono text-slate-400 uppercase tracking-widest block mb-2;
+  }
+  .riq-textarea {
+    @apply w-full bg-slate-800 border border-slate-700 rounded-lg p-3
+           text-sm text-slate-200 placeholder:text-slate-600 resize-none
+           focus:outline-none focus:border-indigo-500 min-h-[11rem]
+           transition-colors duration-150;
+  }
+  .riq-select {
+    @apply w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5
+           text-sm text-slate-200 focus:outline-none focus:border-indigo-500
+           transition-colors duration-150;
+  }
+  .riq-upload-zone {
+    @apply flex items-center gap-2 bg-slate-800 border border-dashed
+           border-slate-600 rounded-lg p-3 cursor-pointer
+           hover:border-slate-400 transition-colors duration-150;
+  }
+
+  /* Buttons */
+  .riq-btn-primary {
+    @apply w-full bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-700
+           text-white font-semibold py-3 rounded-xl
+           flex items-center justify-center gap-2
+           transition-colors duration-150;
+  }
+  .riq-link-btn {
+    @apply text-[10px] text-indigo-400 hover:text-indigo-300
+           font-mono flex items-center gap-1 transition-colors;
+  }
+
+  /* Feedback */
+  .riq-error {
+    @apply bg-red-950 border border-red-800 text-red-300 text-xs rounded-lg p-3;
+  }
+
+  /* Stats */
+  .riq-stats-grid  { @apply grid grid-cols-2 gap-2; }
+  .riq-stat-card   { @apply bg-slate-800 rounded-lg p-3; }
+  .riq-stat-card__value { @apply text-slate-200 font-bold text-lg; }
+  .riq-stat-card__label { @apply text-slate-500 text-xs; }
+
+  /* Section label inside expanded card */
+  .riq-section-label {
+    @apply text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2;
+  }
+}

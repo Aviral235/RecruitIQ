@@ -1,0 +1,25 @@
+Senior Frontend Engineer — FinTech Platform
+
+About the Role:
+We are looking for a Senior Frontend Engineer to join our product engineering team. You will own the architecture, development, and delivery of our customer-facing web application used by 2 million+ users across India.
+
+Requirements:
+- 4+ years of professional frontend engineering experience
+- Expert-level React.js with deep understanding of hooks, context, and performance optimization
+- Strong TypeScript skills (generics, type inference, utility types)
+- Experience with CI/CD pipelines (GitHub Actions, Jenkins, or similar)
+- Familiarity with system design principles (caching, CDN, load balancing)
+- Experience working in Agile/Scrum teams
+- Strong communication skills for cross-functional collaboration
+
+Nice to Have:
+- Experience at a high-growth startup or fintech company
+- Prior mentorship or tech lead experience
+- Open source contributions
+- Knowledge of micro-frontend architecture
+
+What Success Looks Like:
+- Shipping features that directly improve conversion rates or user retention
+- Leading technical design decisions for your squad
+- Mentoring junior engineers and conducting code reviews
+- Contributing to our frontend platform and tooling
